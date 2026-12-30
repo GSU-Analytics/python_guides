@@ -4,7 +4,7 @@ Welcome to the **Python Guides** repository! This repository is dedicated to pro
 
 ## What's Included
 
-- Step-by-step instructions for setting up a Python development environment using Python, Miniconda, and Git.
+- Step-by-step instructions for setting up a Python development environment using Python, uv, and Git.
 - Additional Python-related how-tos.
 - Lists of custom Python repositories and tools.
 
